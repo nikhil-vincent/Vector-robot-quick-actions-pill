@@ -13,6 +13,13 @@ A **floating desktop pill** for Anki Vector on **wire-pod**. It appears only whi
 
 Uses the **wire-pod HTTP API only** (does not hold Vector SDK control).
 
+
+## Screenshots
+
+| Closed pill | Action menu open |
+|-------------|------------------|
+| ![Vector Actions pill](docs/screenshots/pill-closed.png) | ![Vector Actions menu](docs/screenshots/pill-menu.png) |
+
 ---
 
 ## Features
