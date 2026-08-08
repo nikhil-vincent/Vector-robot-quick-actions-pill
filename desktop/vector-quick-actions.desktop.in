@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Vector Actions
+GenericName=Vector Quick Actions Widget
+Comment=Floating Vector Actions (Explore, Sleep, Go Home, Hey Vector) — shows when Vector is online
+Exec=/usr/bin/python3 @PREFIX@/lib/vector-quick-actions/vector-quick-actions.py
+Icon=preferences-desktop-remote-desktop
+Terminal=false
+Categories=Utility;Robotics;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
+Keywords=vector;anki;wire-pod;robot;actions;explore;sleep;

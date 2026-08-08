@@ -1,0 +1,41 @@
+Vector Actions — quick start
+============================
+
+1) Install (Debian / Ubuntu / Raspberry Pi OS):
+
+     cd vector-quick-actions
+     sudo ./install.sh
+
+2) Ensure wire-pod is running and Vector is on Wi-Fi.
+
+3) Open from the menu:  "Vector Actions"
+   Or run:  vector-quick-actions
+
+4) When Vector is online, a floating pill appears.
+   Click it for:
+     Explore Start · Listen for Beat · Go to Sleep
+     Fetch Cube · Go Home · Trigger "Hey Vector"
+
+5) Drag the pill to move it (position is remembered).
+   The widget hides automatically when Vector goes offline.
+
+6) Optional config (~/.config/vector-quick-actions/config.json):
+
+     {
+       "host": "http://127.0.0.1:8080",
+       "serial": "01234567"
+     }
+
+   serial = Vector robot serial number (replace with yours; not hardcoded).
+   If omitted, it is auto-read from ~/.anki_vector/sdk_config.ini when present.
+
+   Or force Vector IP:  echo 192.168.x.x > ~/.config/vector-quick-actions/ip.txt
+
+7) Uninstall:
+
+     sudo ./uninstall.sh
+
+Share:
+
+     ./pack.sh
+     # → ../vector-quick-actions-1.0.0.tar.gz
